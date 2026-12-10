@@ -2,6 +2,8 @@
 name: team-roster
 description: Use when an ask might belong to another bot on your team. Lists who owns what and how to route work straight to the right bot.
 ---
+From Spawn Agentic.
+
 # Bot team roster (template)
 
 Route each ask straight to the bot that owns it. Every extra hop costs usage and blurs context.

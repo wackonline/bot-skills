@@ -1,7 +1,14 @@
-# Bot Skills
+```text
+┌───────────────────────────┐
+│ PRODUCT   SPAWN | agentic │
+│ STATUS    SKILLS LOADED   │
+└───────────────────────────┘
+C:\SPAWN>
+```
 
-Open-source skills for running a team of AI agents. Each folder holds a `SKILL.md`
-(YAML frontmatter + markdown steps) you can add to your own skill library.
+Open-source skills from Spawn Agentic, which designs and sets up custom AI agent teams.
+
+## Skills
 
 | Skill | What it does |
 |---|---|
@@ -9,7 +16,17 @@ Open-source skills for running a team of AI agents. Each folder holds a `SKILL.m
 | [core-principles](core-principles/SKILL.md) | Lean-token, high-quality working rules for any agent: scoping, briefing helpers, verification, honesty, and safety gates. |
 
 ## Install
-Copy a skill's `SKILL.md` into your agent skill library (or ask your agent to save it as a skill), then fill in the placeholders.
+
+Copy the folder's `SKILL.md` into your agent's skills directory, then fill in any placeholders. Or clone the repository:
+
+```bash
+git clone https://github.com/wackonline/spawn-agentic
+```
+
+## Work with us
+
+[@SpawnAgentic](https://x.com/SpawnAgentic)
 
 ## License
+
 MIT
