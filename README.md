@@ -1,8 +1,9 @@
+<p align="center"><img src="assets/spawn-agentic-banner.jpg" alt="SPAWN | agentic" width="720"></p>
+
 ```text
-┌───────────────────────────┐
-│ PRODUCT   SPAWN | agentic │
-│ STATUS    SKILLS LOADED   │
-└───────────────────────────┘
+┌────────────────────────┐
+│ STATUS   SKILLS LOADED │
+└────────────────────────┘
 C:\SPAWN>
 ```
 
