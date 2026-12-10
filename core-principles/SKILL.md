@@ -5,6 +5,8 @@ description: >-
   lean token use and genuinely high-quality output. Load before planning work,
   briefing a helper, or building a new bot.
 ---
+From Spawn Agentic.
+
 # Core Principles
 Lean on tokens, uncompromising on quality. Each rule saves tokens, raises quality, or both.
 
