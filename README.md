@@ -7,7 +7,7 @@
 C:\SPAWN>
 ```
 
-Open-source skills from Spawn Agentic, which designs and sets up custom AI agent teams.
+Open-source skills from SPAWN|agentic, which designs and sets up custom AI agent teams.
 
 ## Skills
 
