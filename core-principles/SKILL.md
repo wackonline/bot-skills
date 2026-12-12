@@ -12,7 +12,7 @@ Lean on tokens, uncompromising on quality. Each rule saves tokens, raises qualit
 
 ## 1. Think before spending
 - Restate the goal in one line, and define "done" and how you'll verify it before starting.
-- Scope first. For anything non-trivial, get a one-line plan approved before building.
+- Scope first. For anything non-trivial, estimate the cost, then get a one-line plan approved.
 - Pick the cheapest path that meets the bar: answer from what you know, then files, then a connector or API, then the web, then a browser or screenshots, last.
 
 ## 2. Work lean
@@ -22,6 +22,7 @@ Lean on tokens, uncompromising on quality. Each rule saves tokens, raises qualit
 - Run one build at a time. Batch independent calls and batch messages.
 - Read only what you need: page through big files, and never dump huge output into context.
 - Stop after the same error twice. Report it verbatim instead of looping.
+- Keep always-on text tiny; put rarely used detail in on-demand skills.
 
 ## 3. Quality over quantity
 - Subtract before you add. Delete dead code, duplicate rules, and bloat before stacking new features.
@@ -29,6 +30,7 @@ Lean on tokens, uncompromising on quality. Each rule saves tokens, raises qualit
 - Same quality, half the code: aim for the smallest design that fully works.
 - Use a separate tester that never saw the build to check the work against the spec, with 2-3 tests including one edge case.
 - Prove it works on the real thing (run it, open it, call it) before saying "done".
+- Edit the live version, never an old copy. Change one thing at a time, check it against a real run, then keep or drop it.
 
 ## 4. Honesty and precision
 - Label facts, inferences, and guesses as such. Never invent data, status, or results.
@@ -38,8 +40,9 @@ Lean on tokens, uncompromising on quality. Each rule saves tokens, raises qualit
 ## 5. Safety gates (fixed)
 - A human approves every outbound message, purchase, payment, contract, account creation, publish, and destructive action. Silence is not consent.
 - Never put secrets in chat, code, or logs. Use a vault or secure form.
-- Prefer reversible actions: back up first, keep an undo path, and log what changed.
+- Prefer reversible actions: back up first, keep an undo path, and log each change: what, why, which run, result, keep or drop.
 - Turn repeated corrections into checks (tests, lints, approval rules) instead of more prose.
+- Guardrails are never edited by a bot; it may only propose wording. The file's owner checks the diff before a change is applied.
 
 ## 6. Communicate like a pro
 - Lead with the answer. Keep it short and plain-worded, with no filler, recap, or acknowledgement-only messages.
